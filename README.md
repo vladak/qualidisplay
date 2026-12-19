@@ -34,7 +34,7 @@ secrets = {
     "pressure_sensor_name": "pressure_hpa",
     "co2_threshold": 1200,
     "temp_font_file": "fonts/InterDisplay-Bold-208-reduced_glyphs.pcf",
-    "co2_font_file": "fonts/InterDisplay-SemiBold-52-reduced_glyphs.pcf",
+    "small_font_file": "fonts/InterDisplay-SemiBold-52-reduced_glyphs.pcf",
     "start_hr": 7,
     "end_hr": 22,
 }
