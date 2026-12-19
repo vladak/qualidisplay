@@ -20,7 +20,7 @@ MQTT_PRESSURE_NAME = "pressure_sensor_name"
 CO2_THRESHOLD = "co2_threshold"
 
 TEMP_FONT_FILE = "temp_font_file"
-CO2_FONT_FILE = "co2_font_file"
+SMALL_FONT_FILE = "co2_font_file"
 
 NTP_SERVER = "ntp_server"
 TZ_OFFSET = "tz_offset"

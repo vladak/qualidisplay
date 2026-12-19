@@ -145,4 +145,4 @@ def check_tunables(secrets: dict) -> None:
     check_int(secrets, CO2_THRESHOLD, min_val=CO2_MIN_VALUE, max_val=CO2_MAX_VALUE)
 
     check_string(secrets, TEMP_FONT_FILE)
-    check_string(secrets, CO2_FONT_FILE)
+    check_string(secrets, SMALL_FONT_FILE)
