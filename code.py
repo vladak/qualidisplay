@@ -373,4 +373,5 @@ except Exception as generic_exception:  # pylint: disable=broad-except
     RELOAD_TIME = 10
     print(f"Performing a supervisor reload in {RELOAD_TIME} seconds")
     time.sleep(RELOAD_TIME)
+    # pylint: disable=no-member
     supervisor.reload()

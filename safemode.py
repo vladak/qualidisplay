@@ -7,11 +7,12 @@ import microcontroller
 # pylint: disable=import-error
 import supervisor
 
+# pylint: disable=no-member
 reason = supervisor.runtime.safe_mode_reason
-if reason == supervisor.SafeModeReason.HARD_FAULT:
+if reason == supervisor.SafeModeReason.HARD_FAULT:  # pylint: disable=no-member
     # pylint: disable=no-member
     microcontroller.reset()  # Reset and start over.
-elif reason == supervisor.SafeModeReason.WATCHDOG:
+elif reason == supervisor.SafeModeReason.WATCHDOG:  # pylint: disable=no-member
     # pylint: disable=no-member
     microcontroller.reset()  # Reset and start over.
 
