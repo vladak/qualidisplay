@@ -229,19 +229,26 @@ def main():
     temp_area.y = 90
     splash.append(temp_area)
 
+    # Small font is used for co2, atm and date.
+    small_font, _, _ = get_font(secrets.get(SMALL_FONT_FILE))
+
     co2_color_default = 0x00FF00
-    co2_font, _, _ = get_font(secrets.get(SMALL_FONT_FILE))
-    co2_area = label.Label(co2_font, text="", color=co2_color_default)
+    co2_area = label.Label(small_font, text="", color=co2_color_default)
     co2_area.x = 10
     co2_area.y = 230
     splash.append(co2_area)
 
-    atm_font, _, _ = get_font(secrets.get(SMALL_FONT_FILE))
-    atm_area = label.Label(atm_font, text="", color=color)
+    atm_area = label.Label(small_font, text="", color=color)
     atm_area.color = 0x0000FF
     atm_area.x = 10
     atm_area.y = 290
     splash.append(atm_area)
+
+    date_area = label.Label(small_font, text="")
+    date_area.color = 0xFFFF00
+    date_area.x = 680
+    date_area.y = 290
+    splash.append(date_area)
 
     # Add the Group to the Display
     graphics.display.root_group = graphics.root_group
@@ -263,8 +270,10 @@ def main():
     blinker = Blinker(co2_area, (co2_label_blink1, co2_label_blink2, co2_label_default))
 
     while True:
-        cur_hr, cur_min = get_time(ntp)
+        cur_hr, cur_min, day, month = get_time(ntp)
         if start_hr <= cur_hr < end_hr:
+            date_area.text = f"{day}.{month}."
+
             metric_dict = metrics.get_metrics()
 
             temperature = metric_dict.get(secrets.get(MQTT_TEMP_NAME))

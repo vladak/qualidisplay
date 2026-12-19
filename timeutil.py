@@ -40,7 +40,8 @@ def dst_offset_eu(time_struct) -> int:
 
 def get_time(ntp):
     """
-    return current time (with DST computed in) from NTP as tuple (hour, minute)
+    return current time (with DST computed in) from NTP as tuple (hour, minute,
+    day of the month, month)
     """
     logger = logging.getLogger(__name__)
 
@@ -66,7 +67,7 @@ def get_time(ntp):
     current_minute = current_time.tm_min
     logger.debug(f"time: {current_hour:2}:{current_minute:02}")
 
-    return current_hour, current_minute
+    return current_hour, current_minute, current_time.tm_mday, current_time.tm_mon
 
 
 def get_time_to_sleep(cur_hr, cur_min, start_hr, end_hr):
