@@ -8,6 +8,9 @@ replaces https://github.com/vladak/zerodisplay/
 
 - [Adafruit Qualia ESP32-S3 for TTL RGB-666 Displays](https://www.adafruit.com/product/5800)
 - [Rectangle RGB TTL TFT Display - 3.2" 320x820 No Touchscreen](https://www.adafruit.com/product/5828)
+- transparent enclosure (upcycled Apple magic mouse enclosure)
+- Samsung USB-A charger
+- Samsung USB-A to USB-C cable, 1.5m
 
 ## Install
 
