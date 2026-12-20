@@ -2,13 +2,16 @@
 
 # qualidisplay
 
-replaces https://github.com/vladak/zerodisplay/
+The goal of this tiny project is to display outside temperature and a few other metrics (CO2, atmospheric pressure) on a display attached to a fridge. This assume this data is already collected elsewhere and available via MQTT. Specifically this assumes [vladak/weather](https://github.com/vladak/weather) (specifically the MQTT broker part and some of the metric collection) and [vladak/shield](https://github.com/vladak/shield) (outside temperature) with [vladak/radio2mqtt](https://github.com/vladak/radio2mqtt) (relaying the outside temperature to MQTT).
+
+Original version: https://github.com/vladak/zerodisplay/
 
 ## Hardware
 
 - [Adafruit Qualia ESP32-S3 for TTL RGB-666 Displays](https://www.adafruit.com/product/5800)
 - [Rectangle RGB TTL TFT Display - 3.2" 320x820 No Touchscreen](https://www.adafruit.com/product/5828)
 - transparent enclosure (upcycled Apple magic mouse enclosure)
+- double sticky tape to attach the enclosure to the vertical surface
 - Samsung USB-A charger
 - Samsung USB-A to USB-C cable, 1.5m
 
